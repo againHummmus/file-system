@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+
+    --panel-bg: #0d1117;
+    --surface-muted: #30363d;
+    --border: #30363d;
+    --hover-bg: #161b22;
+    --active-bg: #21262d;
+    --muted: #c9d1d9;
+    --muted-opaque: #ffffffdc;
+
+    --accent-orange: #ff9f50;
+    --accent-peach: #eca89c;
+    --accent-green: #4ade80;
+    --accent-blue: #60a5fa;
+  }
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-panel: var(--panel-bg);
+  --color-surface-muted: var(--surface-muted);
+  --color-border-base: var(--border);
+  --color-hover-ui: var(--hover-bg);
+  --color-active-ui: var(--active-bg);
+  
+  --color-muted: var(--muted);
+  --color-muted-opaque: var(--muted-opaque);
+
+  --color-accent-orange: var(--accent-orange);
+  --color-accent-peach: var(--accent-peach);
+  --color-accent-green: var(--accent-green);
+  --color-accent-blue: var(--accent-blue);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} 
+
+@layer base {
+
+::-webkit-scrollbar {
+  width: 10px;  
+  height: 10px; 
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);           
+  border-radius: 10px;
+  border: 2px solid transparent;        
+  background-clip: content-box;         
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);  
+  background-clip: content-box;
+}
+
+* {
+  scrollbar-width: thin; 
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent; 
+}
+}
+

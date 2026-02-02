@@ -1,4 +1,4 @@
-import { TerminalDirectivePlugin } from '@/markdown/terminalDirective';
+import { TerminalDirectivePlugin } from '@/app/markdown/terminalDirective';
 import React, { useEffect, useState } from 'react';
 import Markdown from 'react-markdown';
 import remarkDirective from 'remark-directive';
